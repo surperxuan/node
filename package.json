@@ -1,0 +1,19 @@
+{
+  "name": "fire",
+  "version": "2.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "server": "node index.js",
+    "hello": "echo hello world",
+    "test": "node test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "child_process": "^1.0.2",
+    "express": "^5.1.0",
+    "http": "^0.0.1-security"
+  }
+}
